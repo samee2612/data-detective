@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-stone-100 text-stone-900 antialiased; }
+
+.prose-feed p { margin: 0.35rem 0; }
+.prose-feed ul { list-style: disc; padding-left: 1.25rem; margin: 0.35rem 0; }
+.prose-feed ol { list-style: decimal; padding-left: 1.25rem; margin: 0.35rem 0; }
+.prose-feed strong { font-weight: 600; }
+.prose-feed code { @apply font-mono text-[0.8em] bg-stone-200/70 rounded px-1; }
+.prose-feed h1, .prose-feed h2, .prose-feed h3 { font-weight: 600; margin: 0.5rem 0 0.25rem; }
